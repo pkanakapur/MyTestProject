@@ -1,0 +1,244 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta name="x-apple-disable-message-reformatting" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="HandheldFriendly" content="true">
+<title></title>
+<style type="text/css">
+@import url(http://fonts.googleapis.com/css?family=Open+Sans:400,600);
+[style*="Open Sans"] {
+font-family: 'Open Sans', Arial, sans-serif !important
+}
+table, td, a{-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;} /* Prevent WebKit and Windows mobile changing default text sizes */
+body {
+margin:0;
+padding:0;
+-webkit-text-size-adjust: 100%;
+-ms-text-size-adjust: 100%;
+}
+table, td { 
+mso-table-lspace: 0pt;
+mso-table-rspace: 0pt;
+}
+img {
+border:0 none;
+outline:none;
+-ms-interpolation-mode: bicubic;
+}
+a img {
+border:0 none;
+}
+@media only screen and (max-width: 480px) {
+body,table,td,p,a,li,blockquote {
+-webkit-text-size-adjust:none !important;
+}
+table {width: 100% !important;}
+.responsive-header img {
+height: auto !important;
+max-width: 100%; !important;
+width: 100% !important;
+}
+p {
+font-size:22px !important;
+line-height:33px !important;
+}
+.responsive-image img {
+height: auto !important;
+max-width: 100%; !important;
+width: 100% !important;
+}
+td .section {
+font-size:30px !important;
+}
+td.bodycopy {
+font-size:22px !important;
+line-height:33px !important;
+}
+td.bodycopysmaller {
+font-size:18px !important;
+line-height:33px !important;
+}
+td.bodycopyred {
+font-size:22px !important;
+line-height:33px !important;
+}
+body[data-outlook-cycle] .bodycopy {
+font-size:22px !important;
+}
+td.bodycopyaddpadtop {
+padding-top:10px !important;
+font-size:22px !important;
+}
+p .bodycopyaddpadtop {
+padding-top:10px !important;
+font-size:22px !important;
+}
+td.introtext {
+font-size:16px !important;
+line-height:24px !important;
+}
+li.list {
+font-size:22px !important;
+line-height:33px !important;
+}                    
+td.subheadline {
+font-size:26px !important;
+line-height:38px !important;
+}
+table.button {
+width:100% !important;
+}
+td[class="pattern"] .hero_image img { width: 100%; height:auto !important; border: none !important; display:block !important; padding: 0 0 10px 0 !important;}
+*[class="mob-hide"] {
+display: none !important;]
+}
+.appleLinksGray a {color: #cccccc !important; text-decoration: none !important;} 
+td[class="caption"] {
+padding-bottom:10px !important;
+}
+td[class="date"] {
+text-align:left !important;
+font-size:16px !important;
+margin-left:0px !important;
+padding-left:10px !important;
+padding-top:10px !important;
+}
+td[class="subheadlineaddpad"] {
+padding-top:10px !important;
+}
+td[class="pattern"] .hero_image50 img { 
+width: 70% !important; 
+height:auto !important; 
+border: none !important; 
+display:block !important;
+padding: 0 0 10px 0 !important;}
+td[class="pattern"] .spacer { display: none; }
+td[class="pattern"] .col{
+width: 100%;
+display: block;
+}
+td[class="pattern"] table { width: 100%; }
+td[class="pattern"] .col{
+width: 33%;
+}
+td[class="pattern"] .col:first-child { padding-bottom: 0px; }
+td[class="pattern"] .col{
+width: 100%;
+display: block;
+}
+.embiggen {
+font-size:26px !important;
+}
+td[class="pattern"] .col-mid .col-left {
+padding-bottom: 0px;
+}
+img .wrap {
+display:block;
+float:none;
+margin:0 auto 20px !important;
+}
+*[class="mob-hide"] {
+display: none !important;
+}
+.byline { max-height: none !important; font-size: 12px !important; display: block !important; }
+}
+</style>
+<!--[if gte mso 9]>
+<xml>
+<o:OfficeDocumentSettings>
+<o:AllowPNG/>
+<o:PixelsPerInch>96</o:PixelsPerInch>
+</o:OfficeDocumentSettings>
+</xml>
+<![endif]-->
+</head>
+<body style="margin:0; padding:0">
+%%[
+set @campaign_code = AttributeValue('__AdditionalEmailAttribute2')
+set @subkey = AttributeValue('_subscriberkey')
+set @email = AttributeValue('emailaddr')
+if _messagecontext == "SEND" then
+set @pub_name = lookup('Publication_Master_Prod','Publication_Name','campaign_code',@campaign_code)
+UpsertDE("Master_Population_Prod",2,"ContactId", @subkey,"Publication_Name", @pub_name,"Email_Address", @email)
+else
+endif
+]%%
+	<table width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse: collapse; background-color:#c0c0c0" role="presentation">
+	   <custom name="opencounter" type="tracking"/>		
+		<tr>
+			<td style="padding:20px 20px 20px 20px;">
+				<!-- START 600px Container -->			
+				<table width="600" cellspacing="0" cellpadding="0" border="0" style="border-collapse: collapse;"  align="center" bgcolor="#ffffff">
+					<tr>
+						<td style="padding:0px">
+							<table width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse: collapse;">
+								<!--BEGIN HEADER GRAPHIC-->
+								<tr>
+									<td class="responsive-header">
+										<img src="https://image.email.aamc.org/lib/fe8e13727c63047f73/m/1/390e5800-bb80-436b-a0dd-b1895e6a9f0b.png" width="600" height="125" alt="AAMC - Association of American Medical Colleges" style="display:block;"/>
+									</td>
+								</tr>
+							</table>
+						</td>
+					</tr>
+								<!--END HEADER GRAPHIC-->
+					<tr>
+						<td style="padding:20px;">
+							<table width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse: collapse;">
+								<tr>
+									<td class="bodycopy" style="font-size:16px; color:#444444; font-family: arial, helvetica, 'Open Sans'; padding:0 0 20px 0; text-align:left; line-height:24px">
+										Dear %full_name%,
+									</td>
+								</tr>
+								<tr>
+									<td class="bodycopy" style="font-size:16px; color:#444444; font-family: arial, helvetica, 'Open Sans'; padding:0 0 20px 0; text-align:left; line-height:24px">
+										You have been granted the following role%plural_s% for %app_title%%inst_name_derived%:
+									</td>
+								</tr>
+								<tr>
+									<td class="bodycopy" style="font-size:16px; color:#444444; font-family: arial, helvetica, 'Open Sans'; padding:0 0 20px 0; text-align:left; line-height:24px">
+										<ul style="list-style-type:square; margin-top:0px; margin-bottom:0px; padding-top:0px; padding-bottom:0px; line-height:24px;">
+										%products%
+										</ul>									
+									
+									</td>
+								</tr>
+								<tr>
+									<td class="bodycopy" style="font-size:16px; color:#444444; font-family: arial, helvetica, 'Open Sans'; padding:0 0 20px 0; text-align:left; line-height:24px">
+										If you have any questions or if you believe that you have received this email in error, please contact your Institution/program administrator or
+		<a href="https://www.aamc.org/contact-eras?utm_source=sfmc&utm_medium=email&utm_campaign=eras&utm_content=EAM%20registration%20reminder%20to%20Dec%20fellowship%20programs">ERAS Client Technical Support</a>.
+									</td>
+								</tr>
+								<tr>
+									<td class="bodycopy" style="font-size:16px; color:#444444; font-family: arial, helvetica, 'Open Sans'; padding:0 0 20px 0; text-align:left; line-height:24px">
+										Thank you,
+									</td>
+								</tr>
+								<tr>
+									<td class="bodycopy" style="font-size:16px; color:#444444; font-family: arial, helvetica, 'Open Sans'; padding:0 0 20px 0; text-align:left; line-height:24px">
+										The AAMC Account Help Team<br />
+										
+									</td>
+								</tr>
+								<tr>
+									<td class="bodycopy" style="font-size:16px; color:#444444; font-family: arial, helvetica, 'Open Sans'; padding:0 0 20px 0; text-align:left; line-height:24px">
+										<a href="http://www.aamc.org">aamc.org</a>
+									</td>
+								</tr>
+								
+							</table>						
+						</td>
+					</tr>
+				</table>
+			<!-- END 600px Container -->
+			</td>
+		</tr>
+	
+	</table>
+	
+<!--END 100% Background Wrapper-->
+</body>
+</html>

@@ -1,0 +1,19 @@
+Daily Settlement Summary Report for Batch ID a202531411
+
+BATCH REPORT SUMMARY -- FROM PAYPAL
+Time Generated,11/27/2025 01:01:46
+BATCH ID,a202531411
+Settlement Date,11/25/25
+Records in Batch,1
+Total Settled Amount,$ 95.40
+"",,,SETTLEMENT DATA AMOUNT AND COUNT SUMMARY
+SETTLEMENT DATA SUMMARY -- FROM EPAY_PAYMT,,,,Sales,Sales,Return,Return,Total,Total
+Net Amount Included in Workday Upload Files (Non-AMEX),$ .00,,,Amount,Count,Amount,Count,Amount,Count
+Net Amount Included in Workday Upload Files (AMEX),$ .00,,Included,$ .00,0,$ .00,0,$ .00,0
+Net Amount of Transactions Excluded from Workday Upload File,$ 95.40,,Excluded,$ 95.40,1,$ .00,0,$ 95.40,1
+Total Settled Amount,$ 95.40,,Total,$ 95.40,1,$ .00,0,$ 95.40,1
+
+Settled_Transactions_Excluded_from_Workday_11-25-2025
+Invoice Number,Card Type,Transaction Type,Order ID,Transaction Date,Authorization Code,Application,Batch ID,Amount
+,American Express,Auth,VSLO000000055200,11/27/25,A83O1AF3A9C4,VSLO,a202531411,$ 95.40
+Net Amount,,,,,,,,$ 95.40
